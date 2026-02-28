@@ -31,6 +31,7 @@ header {
 
         @media @breakpointMobile {
             flex-direction: column;
+            gap: @espacamento;
         }
     }
 
@@ -87,6 +88,41 @@ header {
 
         &:hover {
             filter: brightness(0.8);
+        }
+    }
+}
+
+// --- ADIÇÃO DO RODAPÉ (FOOTER) ---
+footer {
+    background-color: #cores[texto];
+    color: #cores[branco];
+    padding: (@espacamento * 2) 0;
+    text-align: center;
+    margin-top: (@espacamento * 2);
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        gap: @espacamento;
+        margin-top: @espacamento;
+
+        li {
+            a {
+                display: block;
+                transition: transform 0.3s ease;
+
+                &:hover {
+                    transform: scale(1.2);
+                }
+
+                img {
+                    width: 32px;
+                    height: 32px;
+                    // Deixa os ícones brancos para combinar com o rodapé escuro
+                    filter: brightness(0) invert(1); 
+                }
+            }
         }
     }
 }

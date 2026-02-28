@@ -34,6 +34,7 @@ header .container {
 @media (max-width: 767px) {
   header .container {
     flex-direction: column;
+    gap: 16px;
   }
 }
 header .menu {
@@ -83,4 +84,30 @@ header .menu li a:hover {
 }
 .product-item .product-button:hover {
   filter: brightness(0.8);
+}
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 32px 0;
+  text-align: center;
+  margin-top: 32px;
+}
+footer .social-links {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 16px;
+  margin-top: 16px;
+}
+footer .social-links li a {
+  display: block;
+  transition: transform 0.3s ease;
+}
+footer .social-links li a:hover {
+  transform: scale(1.2);
+}
+footer .social-links li a img {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0) invert(1);
 }
